@@ -1,0 +1,20 @@
+  manual PDF GeM-Bidding-9984132.pdf -> GEM/2026/B/8116037 (not in bids.csv)
+manual PDFs read (pdfs\ + Downloads): 1
+bids needing a PDF read: 479 (this run max 400)
+    block info: status=200 type=text/html server= bytes=47214 title='' mentions=['captcha']
+    saved sample -> blocked_samples\9856551_20261206-230540.html
+  ! GEM/2026/B/8004830 download failed: not a PDF (45117 bytes)
+    block info: status=200 type=text/html server= bytes=41953 title='' mentions=['captcha']
+    saved sample -> blocked_samples\9798597_20261206-230553.html
+  ! GEM/2026/B/7954636 download failed: not a PDF (46725 bytes)
+    block info: status=200 type=text/html server= bytes=45049 title='' mentions=['captcha']
+    saved sample -> blocked_samples\9752211_20261206-230606.html
+  ! GEM/2026/B/7914262 download failed: not a PDF (45285 bytes)
+    block info: status=200 type=text/html server= bytes=46365 title='' mentions=['captcha']
+  ! GEM/2026/B/8349733 download failed: not a PDF (45777 bytes)
+    block info: status=200 type=text/html server= bytes=45261 title='' mentions=['captcha']
+  ! GEM/2026/B/8349753 download failed: not a PDF (48445 bytes)
+  GeM is answering with a captcha page instead of PDFs - stopping downloads. Save PDFs from the browser into Downloads or pdfs\ (see pdfs\needed.html).
+bundled open bids still without a PDF: 155 (list: pdfs\needed.html)
+PDFs read: 0, not reconciled: 0, download failed: 5, left for next run: 474
+diagnostic: downloads that worked before the first block: 0 (blocked after 0s; None = never blocked). Samples: blocked_samples\

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+_tmp.pdf
+update.log
+dashboard.html
+pdfs/
